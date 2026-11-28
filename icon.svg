@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Video Workbench">
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="#F3F1EC"/>
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="14.25" fill="none" stroke="#DED8CE" stroke-width="1.5"/>
+  <rect x="11" y="18" width="34" height="24" rx="4.5" fill="none" stroke="#4E5663" stroke-width="2.4"/>
+  <path d="M24.5 25.2v9.6l8.4-4.8-8.4-4.8Z" fill="#4E5663"/>
+  <path d="M47 21v18M52 25v10" stroke="#B08968" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M17 46h30" stroke="#9AA2AE" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="1.5 4.5"/>
+</svg>

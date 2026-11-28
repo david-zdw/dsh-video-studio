@@ -1,0 +1,64 @@
+{
+  "name": "dsh-video-studio-workbench",
+  "displayName": "视频工作台",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Video workbench for DSH — prompt studio, reference library, case-based visual presets, camera control and async Seedance / MiniMax video generation.",
+  "icon": "icon.svg",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "public",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "THIRD_PARTY_NOTICES.md",
+    "LICENSE",
+    ".gitignore"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-chat"
+      ],
+      "platform": "web"
+    }
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-plugin-catalog",
+    "plugin",
+    "video-generation",
+    "seedance",
+    "minimax",
+    "text-to-video",
+    "image-to-video"
+  ],
+  "license": "MIT",
+  "author": "David (david-zdw)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/david-zdw/dsh-video-studio.git"
+  },
+  "homepage": "https://github.com/david-zdw/dsh-video-studio#readme",
+  "bugs": {
+    "url": "https://github.com/david-zdw/dsh-video-studio/issues"
+  },
+  "engines": {
+    "dsh": ">=0.2.0 <0.3.0"
+  }
+}

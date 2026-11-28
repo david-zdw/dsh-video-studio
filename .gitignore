@@ -1,0 +1,11 @@
+node_modules/
+.ui-check/
+.webbridge/
+scripts/preset-sources/
+__pycache__/
+*.pyc
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
