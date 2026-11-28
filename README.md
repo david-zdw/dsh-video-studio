@@ -1,6 +1,6 @@
 # dsh-video-studio
 
-DSH 侧边栏视频工作台 demo（v0.1.0）。参考 `dsh-image-studio` 的工作台交互，面向 one2api（火山方舟 Ark 异步任务协议）的 Seedance 2.0 / MiniMax H3 视频生成。
+DSH 侧边栏视频工作台（v0.1.0）。参考 `dsh-image-studio` 的工作台交互，面向 one2api（火山方舟 Ark 异步任务协议）的 Seedance 2.0 / MiniMax H3 视频生成。
 
 ## 功能
 
