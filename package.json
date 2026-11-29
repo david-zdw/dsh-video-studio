@@ -1,7 +1,7 @@
 {
   "name": "dsh-video-studio-workbench",
   "displayName": "视频工作台",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "private": false,
   "description": "Video workbench for DSH — prompt studio, reference library, case-based visual presets, camera control and async Seedance / MiniMax video generation.",
   "icon": "icon.svg",
