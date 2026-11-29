@@ -1,6 +1,6 @@
 # dsh-video-studio
 
-DSH 侧边栏视频工作台（v0.2.8）。参考 `dsh-image-studio` 的工作台交互，支持兼容节点（火山方舟 Ark 异步任务协议）的 Seedance 2.0 / MiniMax H3，以及 Seedance 官方、MiniMax 官方 H3、Grok 官方和 MAGI-2 视频生成 API。
+DSH 侧边栏视频工作台（v0.2.9）。参考 `dsh-image-studio` 的工作台交互，支持兼容节点（火山方舟 Ark 异步任务协议）的 Seedance 2.0 / 2.5 / MiniMax H3，以及 Seedance 官方、MiniMax 官方 H3、Grok 官方和 MAGI-2 视频生成 API。
 
 ## 功能
 
@@ -38,7 +38,7 @@ dsh plugin --profile desktop add link:D:/path/to/dsh-video-studio
 
 打开右上角「配置」：
 
-- 服务商：兼容节点（Seedance 2.0 / MiniMax H3）；Seedance 官方（Seedance 2.0 / 2.0 Fast / 2.0 Mini）；MiniMax 官方（MiniMax-H3 / Highspeed / Lite / Max）；Grok 官方（Grok Imagine Video 1.5 / 1.5 Lite / Video）；MAGI-2（magi-2）
+- 服务商：兼容节点（Seedance 2.0 / 2.5 / MiniMax H3）；Seedance 官方（Seedance 2.0 / 2.0 Fast / 2.0 Mini）；MiniMax 官方（MiniMax-H3 / Highspeed / Lite / Max）；Grok 官方（Grok Imagine Video 1.5 / 1.5 Lite / Video）；MAGI-2（magi-2）
 - Base URL：兼容节点地址；Seedance 官方默认 `https://ark.cn-beijing.volces.com`；Grok 官方默认 `https://api.x.ai`；MAGI-2 默认 `https://api.sand.ai/compatible/ark/api/v3`，可在配置中修改
 - API Key：保存在 `$DSH_HOME/video-studio/credentials.json`
 - 默认模型、模型显示名映射（仅改界面显示，payload 仍用原模型 ID）、素材目录、提交前费用确认、界面主题
