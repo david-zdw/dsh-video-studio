@@ -1,6 +1,6 @@
 # dsh-video-studio
 
-DSH 侧边栏视频工作台（v0.2.0）。参考 `dsh-image-studio` 的工作台交互，支持兼容节点（火山方舟 Ark 异步任务协议）的 Seedance 2.0 / MiniMax H3，以及 MiniMax 官方 H3 视频生成 API。
+DSH 侧边栏视频工作台（v0.2.1）。参考 `dsh-image-studio` 的工作台交互，支持兼容节点（火山方舟 Ark 异步任务协议）的 Seedance 2.0 / MiniMax H3，以及 Seedance 官方和 MiniMax 官方 H3 视频生成 API。
 
 ## 功能
 
@@ -36,12 +36,12 @@ dsh plugin --profile desktop add link:D:/path/to/dsh-video-studio
 
 打开右上角「配置」：
 
-- 服务商：兼容节点（Seedance 2.0 / MiniMax H3）；MiniMax 官方（MiniMax-H3 / Highspeed / Lite / Max）；Seedance 官方、MAGI-2、Grok 官方接入为占位
-- Base URL：兼容节点地址，可在配置中修改
+- 服务商：兼容节点（Seedance 2.0 / MiniMax H3）；Seedance 官方（Seedance 2.0 / 2.0 Fast / 2.0 Mini）；MiniMax 官方（MiniMax-H3 / Highspeed / Lite / Max）；MAGI-2、Grok 官方接入为占位
+- Base URL：兼容节点地址；Seedance 官方默认 `https://ark.cn-beijing.volces.com`，可在配置中修改
 - API Key：保存在 `$DSH_HOME/video-studio/credentials.json`
 - 默认模型、素材目录、提交前费用确认、界面主题
 
-> 本地素材通过 `/media/:id` 提供；Seedance 2.0 与 MiniMax 官方 H3 可直接内联参考素材库中的本地文件（`assetId`，单素材 ≤ 20MB），兼容节点中的 MiniMax H3 仅接受公网 HTTPS 直链、不支持 `data:` 内联（可在素材详情中填写 `POST /assets/link`）。
+> 本地素材通过 `/media/:id` 提供；Seedance 2.0（兼容节点 / Seedance 官方）与 MiniMax 官方 H3 可直接内联参考素材库中的本地文件（`assetId`，单素材 ≤ 20MB），兼容节点中的 MiniMax H3 仅接受公网 HTTPS 直链、不支持 `data:` 内联（可在素材详情中填写 `POST /assets/link`）。
 >
 > LibTV 的配色色条来自其 palette API 的 5 个 hex 色值（接口不提供文字提示词）；本工作台会把色值写入配色提示词，不需要额外附色条图。若后续需要更精确的色彩锁定，可将色条图作为额外图片参考。
 
