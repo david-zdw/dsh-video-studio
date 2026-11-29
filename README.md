@@ -1,6 +1,6 @@
 # dsh-video-studio
 
-DSH 侧边栏视频工作台（v0.1.0）。参考 `dsh-image-studio` 的工作台交互，面向 one2api（火山方舟 Ark 异步任务协议）的 Seedance 2.0 / MiniMax H3 视频生成。
+DSH 侧边栏视频工作台（v0.1.2）。参考 `dsh-image-studio` 的工作台交互，面向兼容节点（火山方舟 Ark 异步任务协议）的 Seedance 2.0 / MiniMax H3 视频生成。
 
 ## 功能
 
@@ -36,8 +36,8 @@ dsh plugin --profile desktop add link:D:/path/to/dsh-video-studio
 
 打开右上角「配置」：
 
-- 服务商：one2api 兼容节点（Seedance / MiniMax / MAGI-2 / Grok 官方接入为占位）
-- Base URL：默认 `https://api.one2api.top`
+- 服务商：兼容节点（Seedance / MiniMax / MAGI-2 / Grok 官方接入为占位）
+- Base URL：兼容节点地址，可在配置中修改
 - API Key：保存在 `$DSH_HOME/video-studio/credentials.json`
 - 默认模型、素材目录、提交前费用确认、界面主题
 
