@@ -1,6 +1,6 @@
 # dsh-video-studio
 
-DSH 侧边栏视频工作台（v0.2.5）。参考 `dsh-image-studio` 的工作台交互，支持兼容节点（火山方舟 Ark 异步任务协议）的 Seedance 2.0 / MiniMax H3，以及 Seedance 官方、MiniMax 官方 H3 和 Grok 官方视频生成 API。
+DSH 侧边栏视频工作台（v0.2.6）。参考 `dsh-image-studio` 的工作台交互，支持兼容节点（火山方舟 Ark 异步任务协议）的 Seedance 2.0 / MiniMax H3，以及 Seedance 官方、MiniMax 官方 H3 和 Grok 官方视频生成 API。
 
 ## 功能
 
@@ -11,7 +11,7 @@ DSH 侧边栏视频工作台（v0.2.5）。参考 `dsh-image-studio` 的工作�
 - **素材与角色**：参考素材横向 banner；角色库上传人设图（设定图 / 三视图 / 全身参考）；角色与素材只有添加到参考栏后才可被 `@` 引用
 - **底部工具栏**：模型 / 类型下拉、比例 / 清晰度 / 时长参数浮窗，随模型自动约束（清晰度最高支持 1080p / 2K / 4K）；参数栏与下拉统一高度
 - **供应商切换**：页面右上角提供供应商切换 banner，与右侧工作区左缘对齐，已配置 Key 的服务商可直接切换，当前服务商高亮显示
-- **模型嗅探**：切换/刷新时会读取兼容节点的 `/v1/models`，自动补充 Seedance 2.5 等新模型
+- **模型嗅探**：点击标题栏「嗅探模型」按钮读取兼容节点的 `/v1/models`，补充 Seedance 2.5 等新模型；嗅探模型保留官方原始 ID，可在配置里设置「模型显示名映射」，只改显示名、不改变实际提交参数
 - **预览**：右侧固定信息行（模型 / 模式 / 参数 / 最近生成），浅色点阵光效随所选配色变化
 - **异步任务**：提交后立即进入历史并后台轮询，前端可继续提交新任务；支持进度查看、取消（Seedance）、历史记录（带首帧缩略图）、本地视频转存与预览；成片下载支持 HTTP Range 分段并发（最多 6 段，失败自动回退单流）
 - **历史管理**：历史缩略图与预览区右上角提供删除按钮，删除记录时同步清理本地视频文件；运行中任务需先取消；历史列表支持横向滑动，缩略图尺寸与生图工作台接近
@@ -41,7 +41,7 @@ dsh plugin --profile desktop add link:D:/path/to/dsh-video-studio
 - 服务商：兼容节点（Seedance 2.0 / MiniMax H3）；Seedance 官方（Seedance 2.0 / 2.0 Fast / 2.0 Mini）；MiniMax 官方（MiniMax-H3 / Highspeed / Lite / Max）；Grok 官方（Grok Imagine Video 1.5 / 1.5 Lite / Video）；MAGI-2 接入为占位
 - Base URL：兼容节点地址；Seedance 官方默认 `https://ark.cn-beijing.volces.com`；Grok 官方默认 `https://api.x.ai`，可在配置中修改
 - API Key：保存在 `$DSH_HOME/video-studio/credentials.json`
-- 默认模型、素材目录、提交前费用确认、界面主题
+- 默认模型、模型显示名映射（仅改界面显示，payload 仍用原模型 ID）、素材目录、提交前费用确认、界面主题
 
 > 本地素材通过 `/media/:id` 提供；Seedance 2.0（兼容节点 / Seedance 官方）与 MiniMax 官方 H3 可直接内联参考素材库中的本地文件（`assetId`，单素材 ≤ 20MB），兼容节点中的 MiniMax H3 仅接受公网 HTTPS 直链、不支持 `data:` 内联（可在素材详情中填写 `POST /assets/link`）。
 >
