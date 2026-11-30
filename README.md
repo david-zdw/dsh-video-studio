@@ -28,6 +28,12 @@ git clone https://github.com/david-zdw/dsh-video-studio.git
 dsh plugin --profile desktop add link:D:/path/to/dsh-video-studio
 ```
 
+如果 Git 拉取报 `ERR_PNPM_GIT_RESOLVE_FAILED`，改用 Release 的 tarball（不经过 Git，也不需要 clone）：
+
+```powershell
+dsh plugin --profile desktop add https://github.com/david-zdw/dsh-video-studio/releases/latest/download/dsh-video-studio-workbench.tgz
+```
+
 安装后侧边栏出现「视频工作台」。若窗口在安装前已启动，重新加载窗口或重启 DSH 一次。
 
 ## 更新
